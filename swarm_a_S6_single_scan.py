@@ -1,5 +1,5 @@
 """Swarm-A S6: single conical scan versus conventional tracking.
-Run with swarm_a_pass2.csv in the same folder. Ideal motors, Gaussian beam, ideal parked-feed compensation.
+Run with swarm_a_pass2.csv in the same folder. 
 """
 from pathlib import Path
 import argparse
