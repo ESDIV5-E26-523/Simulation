@@ -1,8 +1,5 @@
 """Swarm-A S6: error-triggered conical scans versus conventional tracking.
-Run with swarm_a_pass2.csv in the same folder. Ideal motors, Gaussian beam, explicit ideal parked-feed compensation.
-C++-style phase synchronization, revolution validation and correlation.
-Fixed C is optional; default adaptive C is provisional pending hardware calibration.
-Direct pointing correction is a simulation policy, not verified C++ motor logic.
+Run with swarm_a_pass2.csv in the same folder.
 """
 from pathlib import Path
 import argparse
